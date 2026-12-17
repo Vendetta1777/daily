@@ -800,3 +800,4 @@ A running log — one entry each day. Newest entries are at the bottom.
 - 2026-12-17 — (4/9) quick note to self. [auto]
 - 2026-12-17 — (5/9) another line for the log. [auto]
 - 2026-12-17 — (6/9) another line for the log. [auto]
+- 2026-12-17 — (7/9) minor cleanup. [auto]
