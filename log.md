@@ -857,3 +857,4 @@ A running log — one entry each day. Newest entries are at the bottom.
 - 2026-12-25 — (2/8) wrapping a piece up. [auto]
 - 2026-12-25 — (3/8) quick note to self. [auto]
 - 2026-12-25 — (4/8) one more entry. [auto]
+- 2026-12-25 — (5/8) small wording fix. [auto]
